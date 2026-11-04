@@ -7,7 +7,7 @@
 | 内容 | 入口 |
 | --- | --- |
 | Git 与 GitHub 使用指南（命令、分支、撤销与网页操作） | [Git 与 GitHub 使用指南](<Git 与 GitHub 使用指南.md>) |
-| Virtuoso 学习记录（独立仓库） | <https://github.com/rani444/Virtuoso> |
+| Virtuoso 学习记录（本地独立仓库，暂未公开） | 见下方「仓库关系」 |
 | 手写规划图 · 学习思路导图 | [assets/plan-mindmap.jpg](assets/plan-mindmap.jpg) |
 | 手写规划图 · 第 1/2 周与持续实践 | [assets/plan-week1-week2-main.jpg](assets/plan-week1-week2-main.jpg) |
 | 环境截图 · VMware 中的 CentOS 7 应用菜单 | [assets/env-vmware-applications.png](assets/env-vmware-applications.png) |
@@ -22,9 +22,9 @@
 | 位置 | 远程地址 | 说明 |
 | --- | --- | --- |
 | `ACdesign/`（本仓库） | 本仓库 | 通用文档与素材 |
-| `ACdesign/Virtuoso/` | <https://github.com/rani444/Virtuoso.git> | Virtuoso 学习记录，自行跟踪 `origin/main` |
+| `ACdesign/Virtuoso/` | 无（远程已移除） | Virtuoso 学习记录，本地独立提交 |
 
-`Virtuoso/` 已写入 `.gitignore`，`git add .` 不会把它记成一个嵌套仓库条目。要更新学习记录，进入 `Virtuoso/` 单独提交和推送。
+`Virtuoso/` 已写入 `.gitignore`，`git add .` 不会把它记成一个嵌套仓库条目。要更新学习记录，进入 `Virtuoso/` 单独提交即可；该仓库的 GitHub 远程已移除，本地提交历史完整保留，需要公开时新建仓库再 `git remote add origin <新地址>` 推送。
 
 ## 存储边界
 
